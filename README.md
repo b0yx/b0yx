@@ -1,77 +1,35 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Khalid Alabsi" width="100%" />
-</p>
+# ![Khalid Alabsi — Frappe and ERPNext developer, Python backend engineer](./assets/banner.svg)
 
-<h1 align="center">Khalid Alabsi</h1>
+I build and customize **Frappe and ERPNext** applications. My work spans **Python backend engineering**, **business process automation**, and **API integrations** for connecting ERP workflows with other systems.
 
-<p align="center">
-  <strong>Frappe & ERPNext Developer</strong>
-</p>
+[LinkedIn](https://www.linkedin.com/in/khalidalabsi) · [Email](mailto:khaled.s.alabsi@gmail.com)
 
-<p align="center">
-  I build and customize ERPNext applications using Frappe Framework.
-</p>
+## Engineering focus
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/khalidalabsi">
-    <img src="https://img.shields.io/badge/LinkedIn-2490EF?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:khaled.s.alabsi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-2490EF?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### <img src="./assets/erp.svg" alt="" width="24" height="24" /> Frappe and ERPNext
 
----
+Custom Frappe apps and ERPNext extensions, including DocTypes, reports, print formats, and role-based permissions.
 
-## About
+### <img src="./assets/backend.svg" alt="" width="24" height="24" /> Backend and APIs
 
-I'm a developer working mainly with **Frappe Framework and ERPNext**.
+Python application logic and MariaDB, API integrations with other systems, and JavaScript for Frappe client-side customization.
 
-I work on custom applications, DocTypes, workflows, reports, print formats, permissions, and integrations.
+### <img src="./assets/workflow.svg" alt="" width="24" height="24" /> Business automation
 
----
+ERPNext workflows and business rules for billing, commissions, and other operational processes.
 
-## Tech Stack
+### <img src="./assets/tooling.svg" alt="" width="24" height="24" /> Development tools
 
-<p>
-  <img src="https://img.shields.io/badge/Frappe-2490EF?style=flat-square&logo=frappe&logoColor=white" />
-  <img src="https://img.shields.io/badge/ERPNext-2490EF?style=flat-square&logo=erpnext&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+Docker, Linux, and Git.
 
----
+## Featured project
 
-## Project
+### iLab · Laboratory ERP
 
-### iLab — Laboratory ERP
+An ERPNext customization for a histopathology laboratory.
 
-ERPNext/Frappe customization for a histopathology laboratory.
+- Laboratory workflows and diagnosis
+- Billing and commission handling
+- Reports, print formats, and permissions
 
-- Laboratory workflow
-- Diagnosis
-- Billing & commissions
-- Reports & print formats
-- Permissions
-
-`Frappe` `ERPNext` `Python` `JavaScript`
-
----
-
-## GitHub
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=b0yx&show_icons=true&theme=dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
-</p>
-
-<p align="center">
-  <strong>Frappe • ERPNext • Python</strong>
-</p>
+**Stack** · Frappe, ERPNext, Python, JavaScript

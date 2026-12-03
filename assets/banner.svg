@@ -1,89 +1,63 @@
-<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Khalid Alabsi - ERPNext Certified Consultant</title>
-  <desc id="desc">Professional banner for an ERPNext Certified Consultant and Frappe Framework Developer based in Sana'a, Yemen.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-labelledby="title description">
+  <title id="title">Khalid Alabsi</title>
+  <desc id="description">Frappe and ERPNext developer, Python backend engineer.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#080C12"/>
-      <stop offset="0.5" stop-color="#0D1117"/>
-      <stop offset="1" stop-color="#080C12"/>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0A111C"/>
+      <stop offset="1" stop-color="#101C2A"/>
     </linearGradient>
-    <linearGradient id="blueGlow" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2490EF" stop-opacity="0"/>
-      <stop offset="0.4" stop-color="#2490EF" stop-opacity="0.15"/>
-      <stop offset="0.7" stop-color="#2490EF" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#2490EF" stop-opacity="0"/>
+    <radialGradient id="light" cx="80%" cy="52%" r="48%">
+      <stop stop-color="#24564F" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#24564F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#204A49"/>
+      <stop offset="1" stop-color="#142933"/>
     </linearGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2490EF"/>
-      <stop offset="1" stop-color="#2490EF" stop-opacity="0.3"/>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#78E4C6"/>
+      <stop offset="1" stop-color="#356B68"/>
     </linearGradient>
-    <linearGradient id="hexGrad" x1="0" y1="0" x2="192" y2="220" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2490EF" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#2490EF" stop-opacity="0.04"/>
-    </linearGradient>
-    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.14 0 0 0 0 0.56 0 0 0 0 0.94 0 0 0 0.6 0"/>
-      <feMerge>
-        <feMergeNode/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="0.5"/>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#9CCAC9" fill-opacity=".18"/>
     </pattern>
+    <linearGradient id="grid-fade">
+      <stop stop-color="#FFF" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#FFF"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity=".45"/>
+    </linearGradient>
+    <mask id="grid-mask" maskUnits="userSpaceOnUse" x="442" y="0" width="398" height="320">
+      <rect x="442" y="0" width="398" height="320" rx="22" fill="url(#grid-fade)"/>
+    </mask>
   </defs>
 
-  <rect width="1200" height="360" fill="url(#bg)"/>
-  <rect width="1200" height="360" fill="url(#grid)"/>
-  <rect width="1200" height="360" fill="url(#blueGlow)"/>
+  <rect x="1" y="1" width="838" height="318" rx="22" fill="url(#background)"/>
+  <rect x="1" y="1" width="838" height="318" rx="22" fill="url(#light)"/>
+  <rect x="442" y="0" width="398" height="320" fill="url(#dots)" mask="url(#grid-mask)"/>
+  <rect x="1" y="1" width="838" height="318" rx="22" fill="none" stroke="#324753" stroke-width="2"/>
 
-  <g opacity="0.6">
-    <path d="M850 20L920 60V140L850 180L780 140V60L850 20Z" fill="none" stroke="#2490EF" stroke-opacity="0.15" stroke-width="1"/>
-    <path d="M960 60L1030 100V180L960 220L890 180V100L960 60Z" fill="url(#hexGrad)" stroke="#2490EF" stroke-opacity="0.1" stroke-width="1"/>
-    <path d="M1070 30L1140 70V150L1070 190L1000 150V70L1070 30Z" fill="none" stroke="#2490EF" stroke-opacity="0.08" stroke-width="1"/>
-    <path d="M910 140L980 180V260L910 300L840 260V180L910 140Z" fill="none" stroke="#2490EF" stroke-opacity="0.06" stroke-width="1"/>
-    <circle cx="850" cy="100" r="3" fill="#2490EF" fill-opacity="0.2"/>
-    <circle cx="960" cy="140" r="3" fill="#2490EF" fill-opacity="0.15"/>
-    <circle cx="1070" cy="110" r="3" fill="#2490EF" fill-opacity="0.12"/>
-    <circle cx="910" cy="220" r="3" fill="#2490EF" fill-opacity="0.1"/>
-    <line x1="850" y1="100" x2="960" y2="140" stroke="#2490EF" stroke-opacity="0.08" stroke-width="1"/>
-    <line x1="960" y1="140" x2="1070" y2="110" stroke="#2490EF" stroke-opacity="0.06" stroke-width="1"/>
-    <line x1="960" y1="140" x2="910" y2="220" stroke="#2490EF" stroke-opacity="0.06" stroke-width="1"/>
+  <g fill="none" stroke="#5BAC9E" stroke-linejoin="round">
+    <path d="M523 188 667 114 811 188 667 262Z" stroke-dasharray="3 6" opacity=".45"/>
+    <path d="M543 131V211L667 275 791 211V131M667 195V275" opacity=".3"/>
+    <path d="M543 197 667 261 791 197 667 133Z" fill="#12242D" stroke-opacity=".48"/>
+    <path d="M543 164 667 228 791 164 667 100Z" fill="#142E37" stroke-opacity=".65"/>
+    <path d="M543 131 667 195 791 131 667 67Z" fill="url(#surface)" stroke="url(#edge)" stroke-width="1.8"/>
+    <path d="M570 131 667 81 764 131 667 181ZM595 118l97 50m-72-63 97 50m-72-63 97 50m-147 2 97-50m-72 63 97-50m-72 63 97-50" opacity=".34"/>
+    <path d="M589 134 622 117 666 139 715 114 747 130M666 139v29" stroke="#87EDD4" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M747 130v36l35 18M589 134v35l-24 12" stroke="#74D6BB" stroke-dasharray="2 5" stroke-linecap="round" opacity=".6"/>
+  </g>
+  <g fill="#B2F9E7" stroke="#244D47" stroke-width="2">
+    <circle cx="589" cy="134" r="5"/>
+    <circle cx="666" cy="139" r="6"/>
+    <circle cx="747" cy="130" r="5"/>
+    <circle cx="666" cy="168" r="4"/>
   </g>
 
-  <g transform="translate(70 50)">
-    <rect x="0" y="0" width="680" height="260" rx="4" fill="#0D1117" fill-opacity="0.8" stroke="#2490EF" stroke-opacity="0.25" stroke-width="1.5"/>
-    <rect x="0" y="0" width="680" height="3" fill="#2490EF"/>
-    <rect x="24" y="40" width="180" height="4" rx="2" fill="url(#accentLine)"/>
-    <text x="24" y="92" fill="#FFFFFF" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">Khalid Alabsi</text>
-    <text x="26" y="130" fill="#2490EF" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="600">ERPNext Certified Consultant</text>
-    <text x="26" y="158" fill="#CCCCCC" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="17" font-weight="500">Frappe Framework Developer | ERP Implementation Consultant</text>
-    <text x="26" y="192" fill="#8B949E" font-family="Consolas, 'JetBrains Mono', monospace" font-size="14">ERPNext • Frappe • Python • Business Automation</text>
-    <g transform="translate(26 218)">
-      <rect x="0" y="0" width="100" height="26" rx="3" fill="#2490EF"/>
-      <text x="50" y="17" fill="#FFFFFF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="700" text-anchor="middle">ERPNEXT</text>
-      <rect x="112" y="0" width="100" height="26" rx="3" fill="#0D1117" stroke="#2490EF" stroke-opacity="0.5" stroke-width="1"/>
-      <text x="162" y="17" fill="#FFFFFF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="700" text-anchor="middle">FRAPPE</text>
-      <rect x="224" y="0" width="100" height="26" rx="3" fill="#0D1117" stroke="#2490EF" stroke-opacity="0.5" stroke-width="1"/>
-      <text x="274" y="17" fill="#FFFFFF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="700" text-anchor="middle">PYTHON</text>
-      <rect x="336" y="0" width="120" height="26" rx="3" fill="#0D1117" stroke="#2490EF" stroke-opacity="0.5" stroke-width="1"/>
-      <text x="396" y="17" fill="#FFFFFF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="700" text-anchor="middle">AUTOMATION</text>
-    </g>
-  </g>
-
-  <g transform="translate(810 100)" filter="url(#softGlow)">
-    <path d="M96 0L192 55V165L96 220L0 165V55L96 0Z" fill="#0D1117" stroke="#2490EF" stroke-width="2.5"/>
-    <path d="M96 32L164 71V149L96 188L28 149V71L96 32Z" fill="#080C12" stroke="#2490EF" stroke-opacity="0.4" stroke-width="1.5"/>
-    <path d="M96 60L140 86V134L96 160L52 134V86L96 60Z" fill="none" stroke="#2490EF" stroke-opacity="0.25" stroke-width="1"/>
-    <circle cx="96" cy="110" r="8" fill="#2490EF" fill-opacity="0.15" stroke="#2490EF" stroke-opacity="0.5" stroke-width="1.5"/>
-    <circle cx="96" cy="110" r="3" fill="#2490EF"/>
-  </g>
-
-  <g opacity="0.75">
-    <text x="850" y="280" fill="#8B949E" font-family="Consolas, 'JetBrains Mono', monospace" font-size="13">SANA'A, YEMEN</text>
-    <text x="70" y="338" fill="#2490EF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="600">ERP SOLUTIONS</text>
-    <text x="210" y="338" fill="#8B949E" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12">FRAPPE FRAMEWORK</text>
-    <text x="400" y="338" fill="#8B949E" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12">BUSINESS AUTOMATION</text>
+  <text x="48" y="67" fill="#8CE7CF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="25">@b0yx</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="45" y="149" fill="#F3F8FA" font-size="66" font-weight="700" letter-spacing="-2">Khalid Alabsi</text>
+    <path d="M49 181h54" stroke="#77DFC4" stroke-width="3" stroke-linecap="round"/>
+    <text x="48" y="224" fill="#D9EEE9" font-size="34" font-weight="600">Frappe &amp; ERPNext</text>
+    <text x="48" y="265" fill="#A9C2CC" font-size="32">Python backend engineering</text>
   </g>
 </svg>
